@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Buffalo Burger - Order Now">
+  <title>Order Now - Buffalo Burger</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Header Section -->
+  <header class="header">
+    <div class="header__container">
+      <!-- Logo -->
+      <div class="header__logo">
+        <a href="index.html" class="logo">
+          <span class="logo__text">Buffalo Burger</span>
+        </a>
+      </div>
+
+      <!-- Navigation -->
+      <nav class="header__nav nav">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a href="index.html" class="nav__link">Home</a>
+          </li>
+          <li class="nav__item">
+            <a href="index.html#menu" class="nav__link">Menu</a>
+          </li>
+          <li class="nav__item">
+            <a href="offers.html" class="nav__link">Offers</a>
+          </li>
+          <li class="nav__item">
+            <a href="branches.html" class="nav__link">Branches</a>
+          </li>
+          <li class="nav__item">
+            <a href="order.html" class="nav__link nav__link--cta">Order Now</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Order Page Hero -->
+  <section class="order-hero">
+    <div class="order-hero__container">
+      <h1 class="order-hero__title">Complete Your Order</h1>
+      <p class="order-hero__description">Fast, fresh, and delicious Buffalo Burgers delivered to your door</p>
+    </div>
+  </section>
+
+  <!-- Main Order Section -->
+  <section class="order" id="order">
+    <div class="order__container">
+      <!-- Left Column: Checkout Form -->
+      <div class="order__form-section">
+        <div class="checkout-form">
+          <h2 class="checkout-form__title">Delivery Details</h2>
+
+          <form class="checkout-form__form" action="#" method="POST">
+            <!-- Full Name Field -->
+            <div class="form-group">
+              <label for="fullname" class="form-group__label">Full Name</label>
+              <input type="text" id="fullname" name="fullname" class="form-group__input"
+                placeholder="Enter your full name" required>
+            </div>
+
+            <!-- Phone Number Field -->
+            <div class="form-group">
+              <label for="phone" class="form-group__label">Phone Number</label>
+              <input type="tel" id="phone" name="phone" class="form-group__input" placeholder="+20 100 000 0000"
+                required>
+            </div>
+
+            <!-- Delivery Address Field -->
+            <div class="form-group">
+              <label for="address" class="form-group__label">Delivery Address</label>
+              <textarea id="address" name="address" class="form-group__textarea"
+                placeholder="Enter your complete delivery address" rows="4" required></textarea>
+            </div>
+
+            <!-- Branch Selection -->
+            <div class="form-group">
+              <label for="branch" class="form-group__label">Select Branch</label>
+              <select id="branch" name="branch" class="form-group__select" required>
+                <option value="">Choose your nearest branch...</option>
+                <option value="nasr-city">Nasr City</option>
+                <option value="tagamoa">Tagamoa</option>
+                <option value="zamalek">Zamalek</option>
+                <option value="downtown">Downtown Cairo</option>
+                <option value="sheikh-zayed">Sheikh Zayed</option>
+                <option value="nac">New Administrative Capital</option>
+              </select>
+            </div>
+
+            <!-- Payment Method -->
+            <fieldset class="form-group form-group--fieldset">
+              <legend class="form-group__legend">Payment Method</legend>
+              <div class="radio-group">
+                <div class="radio-group__item">
+                  <input type="radio" id="cash" name="payment" value="cash" class="radio-group__input" checked>
+                  <label for="cash" class="radio-group__label">Cash on Delivery</label>
+                </div>
+                <div class="radio-group__item">
+                  <input type="radio" id="card" name="payment" value="card" class="radio-group__input">
+                  <label for="card" class="radio-group__label">Credit Card</label>
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- Submit Button -->
+            <button type="submit" class="checkout-form__submit button button--primary button--large">
+              Place Order
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Right Column: Order Summary -->
+      <div class="order__summary-section">
+        <div class="order-summary">
+          <h2 class="order-summary__title">Order Summary</h2>
+
+          <!-- Order Items -->
+          <div class="order-summary__items">
+            <!-- Item 1 -->
+            <div class="order-item">
+              <div class="order-item__details">
+                <h3 class="order-item__name">Double Dynamite Combo</h3>
+                <p class="order-item__description">2x Buffalo Classic + Fries + Drink</p>
+              </div>
+              <div class="order-item__price-wrapper">
+                <span class="order-item__quantity">1x</span>
+                <span class="order-item__price">$18.19</span>
+              </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="order-item">
+              <div class="order-item__details">
+                <h3 class="order-item__name">Spicy Inferno Burger</h3>
+                <p class="order-item__description">Double patty, jalapeños, spicy mayo</p>
+              </div>
+              <div class="order-item__price-wrapper">
+                <span class="order-item__quantity">1x</span>
+                <span class="order-item__price">$14.99</span>
+              </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="order-item">
+              <div class="order-item__details">
+                <h3 class="order-item__name">Large Fries</h3>
+                <p class="order-item__description">Crispy golden fries</p>
+              </div>
+              <div class="order-item__price-wrapper">
+                <span class="order-item__quantity">1x</span>
+                <span class="order-item__price">$5.99</span>
+              </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="order-item">
+              <div class="order-item__details">
+                <h3 class="order-item__name">Coca-Cola</h3>
+                <p class="order-item__description">Large bottle (500ml)</p>
+              </div>
+              <div class="order-item__price-wrapper">
+                <span class="order-item__quantity">1x</span>
+                <span class="order-item__price">$3.99</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Order Divider -->
+          <div class="order-summary__divider"></div>
+
+          <!-- Price Breakdown -->
+          <div class="order-summary__breakdown">
+            <div class="price-row">
+              <span class="price-row__label">Subtotal</span>
+              <span class="price-row__value">$43.16</span>
+            </div>
+            <div class="price-row">
+              <span class="price-row__label">Delivery Fee</span>
+              <span class="price-row__value">$2.50</span>
+            </div>
+            <div class="price-row price-row--total">
+              <span class="price-row__label">Total</span>
+              <span class="price-row__value">$45.66</span>
+            </div>
+          </div>
+
+          <!-- Order Note -->
+          <div class="order-summary__note">
+            <p class="order-summary__note-text">🎉 Save 15% on your next order with the Buffalo Burger app!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action Section -->
+  <section class="cta-section">
+    <div class="cta-section__container">
+      <h2 class="cta-section__title">Questions?</h2>
+      <p class="cta-section__description">Call us at <a href="tel:+201012345678"
+          style="color: inherit; text-decoration: underline;">+20 101 234 5678</a> for support</p>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="footer__container">
+      <div class="footer__content">
+        <p>&copy; 2024 Buffalo Burger. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
